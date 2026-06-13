@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>نظيف | خدمة تنظيف المنازل والشقق</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap"
+        rel="stylesheet" />
+
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav id="mainNav">
+        <a href="#" class="logo">
+            <div class="logo-icon">🧹</div>
+            <span class="logo-text">نظيف<em>+</em></span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#why">لماذا نحن</a></li>
+            <li><a href="#steps">كيف نعمل</a></li>
+            <li><a href="#reviews">آراء العملاء</a></li>
+        </ul>
+        <a href="#contact" class="nav-btn">احجز الآن</a>
+        <button class="nav-ham" onclick="document.getElementById('mainNav').classList.toggle('mobile-nav-open')">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-blob"></div>
+        <div class="hero-blob2"></div>
+        <div class="hero-inner">
+            <div>
+                <span class="hero-badge">خدمة تنظيف محترفة · موثوقة · سريعة</span>
+                <h1>
+                    منزلك يستحق<br />
+                    أن يكون<br />
+                    <span class="accent wave-line">نظيفاً دائماً</span>
+                </h1>
+                <p class="hero-desc">فريق محترف متخصص في تنظيف المنازل والشقق والمكاتب. نصل إليك في الموعد المحدد ونترك
+                    مكانك يلمع بضمان الرضا التام.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-main">احجز الآن — مجاناً</a>
+                    <a href="#services" class="btn-sec">تعرف على خدماتنا</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hstat"><strong>+<em id="c1">0</em></strong><span>عميل سعيد</span></div>
+                    <div class="hstat"><strong><em id="c2">0</em>٪</strong><span>رضا مضمون</span></div>
+                    <div class="hstat"><strong>+<em id="c3">0</em></strong><span>منزل تم تنظيفه</span></div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-scene">
+                    🏠
+                    <div class="hero-float hf1"><span class="hf-dot"></span> متاح الآن</div>
+                    <div class="hero-float hf2"><span class="stars">★★★★★</span> ٥/٥</div>
+                    <div class="hero-float hf3">✅ ضمان الرضا</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAVE -->
+    <svg class="wave-div" viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#EFF6FF" />
+    </svg>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="sec-header reveal">
+            <span class="sec-label">خدماتنا</span>
+            <h2 class="sec-title">كل ما يحتاجه منزلك</h2>
+            <p class="sec-sub">نقدم طيفاً واسعاً من خدمات التنظيف الاحترافية لتلبية جميع احتياجاتك.</p>
+        </div>
+        <div class="services-grid">
+            <div class="srv-card reveal">
+                <div class="srv-icon">🏠</div>
+                <h3>تنظيف المنازل</h3>
+                <p>تنظيف شامل لجميع غرف المنزل من الأرضيات إلى الأسقف بمنتجات آمنة وفعّالة.</p>
+            </div>
+            <div class="srv-card reveal">
+                <div class="srv-icon">🛋️</div>
+                <h3>تنظيف الأثاث والستائر</h3>
+                <p>تنظيف عميق للكنبات والستائر والسجاد بأحدث معدات الغسيل البخاري.</p>
+            </div>
+            <div class="srv-card reveal">
+                <div class="srv-icon">🪟</div>
+                <h3>تنظيف الزجاج والنوافذ</h3>
+                <p>نوافذ وواجهات زجاجية لامعة وخالية من الآثار باستخدام محاليل متخصصة.</p>
+            </div>
+            <div class="srv-card reveal">
+                <div class="srv-icon">🍳</div>
+                <h3>تنظيف المطابخ</h3>
+                <p>إزالة الدهون والترسبات من الأسطح والأجهزة والخزائن بتعقيم كامل.</p>
+            </div>
+            <div class="srv-card reveal">
+                <div class="srv-icon">🚿</div>
+                <h3>تنظيف الحمامات</h3>
+                <p>تعقيم وتلميع الحمامات والمراحيض والمغاسل بمواد مطهرة معتمدة.</p>
+            </div>
+            <div class="srv-card reveal">
+                <div class="srv-icon">🏢</div>
+                <h3>تنظيف المكاتب والشركات</h3>
+                <p>خدمة دورية أو يومية لبيئة عمل نظيفة ومنظمة تعزز إنتاجية فريقك.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- WAVE 2 -->
+    <svg class="wave-div" viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none"
+        style="transform:scaleY(-1);background:#EFF6FF">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#FAFCFF" />
+    </svg>
+
+    <!-- WHY US -->
+    <section id="why">
+        <div class="why-inner">
+            <div class="reveal">
+                <span class="sec-label">لماذا نحن</span>
+                <h2 class="sec-title">أسباب تجعلنا الخيار الأول</h2>
+                <p class="sec-sub" style="text-align:right;margin:0 0 .5rem">نفخر بتقديم أعلى معايير الجودة والموثوقية
+                    في كل زيارة.</p>
+                <div class="why-list">
+                    <div class="why-item">
+                        <div class="why-icon">⚡</div>
+                        <div>
+                            <h4>سرعة الاستجابة</h4>
+                            <p>نصلك في الموعد المتفق عليه دون تأخير، ونُنجز العمل بكفاءة عالية.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🌿</div>
+                        <div>
+                            <h4>منتجات آمنة للأسرة</h4>
+                            <p>نستخدم منتجات تنظيف صديقة للبيئة وآمنة للأطفال والحيوانات الأليفة.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🛡️</div>
+                        <div>
+                            <h4>فريق موثوق ومُدرَّب</h4>
+                            <p>جميع أفراد فريقنا مُدرَّبون، معتمدون، وخاضعون للتحقق الأمني.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">💰</div>
+                        <div>
+                            <h4>أسعار شفافة وتنافسية</h4>
+                            <p>لا رسوم خفية. تعرف على السعر الكامل قبل بدء العمل.</p>
+                        </div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🔄</div>
+                        <div>
+                            <h4>ضمان إعادة التنظيف</h4>
+                            <p>إذا لم تكن راضياً بشكل كامل، نعود ونُعيد التنظيف مجاناً خلال ٢٤ ساعة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="why-visual reveal">
+                <div class="why-num-card"><big>٩٨<em>٪</em></big><span>معدل الرضا</span></div>
+                <div class="why-num-card"><big>٥K<em>+</em></big><span>منزل نظّفناه</span></div>
+                <div class="why-num-card"><big>٧</big><span>سنوات خبرة</span></div>
+                <div class="why-num-card"><big>٢٤/٧</big><span>خدمة متاحة</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEPS -->
+    <section id="steps">
+        <div class="sec-header reveal" style="max-width:1160px;margin:0 auto 4rem">
+            <span class="sec-label">كيف نعمل</span>
+            <h2 class="sec-title">٤ خطوات بسيطة للمنزل اللامع</h2>
+        </div>
+        <div class="steps-grid" style="max-width:1160px;margin:auto">
+            <div class="step-item reveal">
+                <div class="step-circle">📞</div>
+                <h3>تواصل معنا</h3>
+                <p>اتصل بنا أو أرسل طلبك عبر النموذج أو الواتساب.</p>
+            </div>
+            <div class="step-item reveal">
+                <div class="step-circle">📅</div>
+                <h3>حدد الموعد</h3>
+                <p>اختر اليوم والوقت المناسب لك ونحن نلتزم به.</p>
+            </div>
+            <div class="step-item reveal">
+                <div class="step-circle">🧹</div>
+                <h3>نصل وننظف</h3>
+                <p>يصل فريقنا مجهزاً بالكامل لتنظيف منزلك باحترافية.</p>
+            </div>
+            <div class="step-item reveal">
+                <div class="step-circle">✨</div>
+                <h3>استمتع بالنظافة</h3>
+                <p>منزل يلمع وأنت في راحة تامة مع ضمان الرضا.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews">
+        <div class="sec-header reveal" style="max-width:1160px;margin:0 auto 3.5rem">
+            <span class="sec-label">آراء العملاء</span>
+            <h2 class="sec-title">ماذا يقول عملاؤنا؟</h2>
+            <p class="sec-sub">أكثر من ٥٠٠٠ عميل سعيد — هذا ليس مجرد كلام، هذه تجارب حقيقية.</p>
+        </div>
+        <div class="reviews-grid" style="max-width:1160px;margin:auto">
+            <div class="review-card reveal">
+                <div class="rev-stars">★★★★★</div>
+                <p class="rev-text">"خدمة ممتازة جداً! الفريق جاء في الموعد وترك الشقة أنظف مما تخيلت. سأتعامل معهم
+                    دائماً."</p>
+                <div class="rev-author">
+                    <div class="rev-avatar">👩</div>
+                    <div>
+                        <div class="rev-name">منال س.</div>
+                        <div class="rev-loc">الرياض</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card reveal">
+                <div class="rev-stars">★★★★★</div>
+                <p class="rev-text">"أفضل قرار اتخذته هو الاشتراك في خدمتهم الشهرية. المنزل دائماً نظيف وأنا مرتاحة
+                    تماماً."</p>
+                <div class="rev-author">
+                    <div class="rev-avatar">👨</div>
+                    <div>
+                        <div class="rev-name">عبدالله م.</div>
+                        <div class="rev-loc">جدة</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card reveal">
+                <div class="rev-stars">★★★★★</div>
+                <p class="rev-text">"طلبت تنظيف المكتب ومنذ ذلك اليوم نتعامل معهم بشكل أسبوعي. محترفون ومنضبطون."</p>
+                <div class="rev-author">
+                    <div class="rev-avatar">👩</div>
+                    <div>
+                        <div class="rev-name">رنا خ.</div>
+                        <div class="rev-loc">دبي</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <div class="cta-band reveal">
+        <h2>منزلك يستحق الأفضل</h2>
+        <p>احجز جلستك الأولى الآن واحصل على خصم ١٥٪ على أول طلب لك. العرض محدود!</p>
+        <a href="#contact" class="btn-white">احجز بخصم ١٥٪ الآن</a>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="contact-inner">
+            <div class="reveal">
+                <span class="sec-label">احجز الآن</span>
+                <h2 class="sec-title">ابدأ بمنزل أنظف اليوم</h2>
+                <p class="sec-sub">أرسل طلبك وسيتواصل معك فريقنا خلال ١٥ دقيقة لتأكيد الحجز.</p>
+                <div class="contact-chips" style="margin-top:1.5rem">
+                    <span class="chip">✅ بدون دفع مسبق</span>
+                    <span class="chip">⚡ رد خلال ١٥ دقيقة</span>
+                    <span class="chip">🛡️ ضمان الرضا</span>
+                    <span class="chip">🎁 خصم ١٥٪ أول طلب</span>
+                </div>
+                <div style="margin-top:2.5rem;display:flex;flex-direction:column;gap:1rem">
+                    <div style="display:flex;align-items:center;gap:.8rem;font-size:.9rem"><span
+                            style="font-size:1.3rem">📞</span><span>920 000 000</span></div>
+                    <div style="display:flex;align-items:center;gap:.8rem;font-size:.9rem"><span
+                            style="font-size:1.3rem">💬</span><span>واتساب: 0500000000</span></div>
+                    <div style="display:flex;align-items:center;gap:.8rem;font-size:.9rem"><span
+                            style="font-size:1.3rem">📧</span><span>info@nazif.com</span></div>
+                </div>
+            </div>
+            <div class="contact-form reveal">
+                <div class="form-row">
+                    <div class="form-group"><label>الاسم الكريم</label><input type="text" placeholder="محمد أحمد" />
+                    </div>
+                    <div class="form-group"><label>رقم الهاتف</label><input type="tel" placeholder="05xxxxxxxx" /></div>
+                </div>
+                <div class="form-group"><label>الخدمة المطلوبة</label>
+                    <select>
+                        <option>اختر الخدمة...</option>
+                        <option>تنظيف منزل كامل</option>
+                        <option>تنظيف شقة</option>
+                        <option>تنظيف أثاث وستائر</option>
+                        <option>تنظيف مكتب أو شركة</option>
+                        <option>تنظيف زجاج ونوافذ</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>المدينة</label><input type="text" placeholder="الرياض" /></div>
+                    <div class="form-group"><label>الموعد المفضل</label><input type="date" /></div>
+                </div>
+                <div class="form-group"><label>ملاحظات إضافية (اختياري)</label><textarea
+                        placeholder="اكتب أي تفاصيل إضافية..."></textarea></div>
+                <button class="form-submit" onclick="submitForm()">إرسال الطلب — احصل على خصم ١٥٪ 🎁</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="foot-inner">
+            <div class="foot-top">
+                <div class="foot-brand">
+                    <h3>نظيف<em>+</em></h3>
+                    <p>خدمة تنظيف احترافية موثوقة لمنازل وشقق ومكاتب، بفريق مدرب وأسعار شفافة.</p>
+                </div>
+                <div class="foot-col">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#services">خدماتنا</a></li>
+                        <li><a href="#why">لماذا نحن</a></li>
+                        <li><a href="#steps">كيف نعمل</a></li>
+                        <li><a href="#reviews">آراء العملاء</a></li>
+                    </ul>
+                </div>
+                <div class="foot-col">
+                    <h4>الخدمات</h4>
+                    <ul>
+                        <li><a href="#">تنظيف منازل</a></li>
+                        <li><a href="#">تنظيف شقق</a></li>
+                        <li><a href="#">تنظيف مكاتب</a></li>
+                        <li><a href="#">تنظيف أثاث</a></li>
+                    </ul>
+                </div>
+                <div class="foot-col foot-contact">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li><span>📞</span><span>920 000 000</span></li>
+                        <li><span>💬</span><a href="#">واتساب</a></li>
+                        <li><span>📧</span><a href="#">info@nazif.com</a></li>
+                        <li><span>📍</span><span>الرياض، المملكة</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>© 2026 نظيف+. جميع الحقوق محفوظة.</span>
+                <a href="#">سياسة الخصوصية</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOAT -->
+    <div class="float-btns">
+        <a href="tel:920000000" class="f-btn f-ph" title="اتصل">📞</a>
+        <a href="https://wa.me/966500000000" class="f-btn f-wa" target="_blank" title="واتساب">💬</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
